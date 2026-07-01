@@ -1,25 +1,11 @@
 import React, { useState } from "react";
+import Count from "./component/Count";
 
 const App = () => {
   const [count, setCount] = useState(0);
 
-
   return (
-    <div>
-      <h1>Count: { count }</h1>
-
-      <button onClick={ () => setCount(count + 1) }>
-        Increase
-      </button>
-      
-      <button onClick={ () => setCount(count > 0 ? count - 1 : 0) }>
-        Decrease
-      </button>
-
-      <button onClick={ () => setCount(0) }>
-        Reset
-      </button>
-    </div>
+    <Count count={ count } setCount={ setCount } />
   );
 };
 
